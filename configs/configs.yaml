@@ -1,0 +1,17 @@
+detector:
+  type: yolox
+  conf_thresh: 0.3
+
+tracker:
+  track_thresh: 0.5      # Track activation threshold
+  track_buffer: 30       # Keep lost tracks for 30 frames
+  match_thresh: 0.8      # Association threshold
+  
+  depth_filtering:
+    enabled: true
+    y_diff_thresh: 50    # Pixels for depth check
+    size_ratio_thresh: 0.5
+
+gmc:
+  method: orb
+  enabled: true
